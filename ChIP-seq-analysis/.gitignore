@@ -1,0 +1,5 @@
+work/
+data/*
+!data/README.md
+reference/*
+!reference/README.md

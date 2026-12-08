@@ -1,0 +1,12 @@
+name: chipseq
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - bwa
+  - samtools
+  - macs2
+  - homer
+  - bedtools
+  - meme
