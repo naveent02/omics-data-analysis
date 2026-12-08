@@ -1,1 +1,0 @@
-Place E.coli_BW25113.fasta, E.coli_BW25113_annotation.gff and E.coli_BW25113_annotation.bed here. Use matching contig names. The closest-feature filter assumes the original eight-column BED with feature type in column 8.

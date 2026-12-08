@@ -31,7 +31,7 @@ bash scripts/01\_alignment\_peak\_calling.sh
 bash scripts/02\_peak\_annotation\_motif.sh
 ```
 
-Sample D uses `--nomodel --extsize 147`, an assumed fragment length from the practical. Sample C uses the default model. The original installation-specific MACS2 compatibility workaround is not required in a compatible environment.
+
 
 ## Results
 
@@ -62,6 +62,4 @@ MEME analyzed 993 Sample C peak sequences spanning 541,509 bp and reported three
 !\[MEME motif discovery](results/meme\_motifs.png)
 
 These motifs represent candidate sequence patterns associated with enriched regions.
-
-
 
