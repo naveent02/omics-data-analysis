@@ -1,0 +1,13 @@
+name: yeast-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - fastqc
+  - bowtie2
+  - r-base
+  - bioconductor-rsubread
+  - bioconductor-edger
+  - r-gprofiler2
+  - r-ggplot2
+  - r-pheatmap

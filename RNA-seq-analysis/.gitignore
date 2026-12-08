@@ -1,0 +1,8 @@
+work/
+results/generated/
+data/*
+!data/README.md
+reference/*
+!reference/README.md
+.Rhistory
+.RData
