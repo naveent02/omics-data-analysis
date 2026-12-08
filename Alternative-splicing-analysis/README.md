@@ -45,25 +45,25 @@ Rscript scripts/02_SGSeq_analysis.R
 
 Two exon features (E1 and E2) are connected by junction J1. WT1 shows the highest displayed junction expression and Mut1 the lowest.
 
-![YAL030W features](results/original/YAL030W_features.png)
+![YAL030W features](results/YAL030W_features.png)
 
 ### Gene ID 500
 
 A single annotated exon with varying coverage across the four samples.
 
-![Gene 500](results/original/gene_500_coverage.png)
+![Gene 500](results/gene_500_coverage.png)
 
 ### Gene ID 1653
 
 Three annotated exon features with different coverage patterns across samples.
 
-![Gene 1653](results/original/gene_1653_coverage.png)
+![Gene 1653](results/gene_1653_coverage.png)
 
 ### Gene ID 1715 (YER044C-A)
 
 Two annotated exon features and a junction on the negative strand. Coverage is concentrated around E2 in WT1, WT2 and Mut1, while Mut2 also shows coverage across E1.
 
-![Gene 1715](results/original/gene_1715_coverage.png)
+![Gene 1715](results/gene_1715_coverage.png)
 
 Coverage panels are ordered WT1, WT2, Mut1 and Mut2. The observed differences in junction expression and read coverage provide an exploratory view of splice-feature usage; statistical differential splicing was not tested.
 
