@@ -8,6 +8,7 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 |---|---|
 | [RNA-seq Analysis](./RNA-seq-analysis) | Quality control, sequence alignment, gene quantification, differential gene expression, functional enrichment and expression normalization. |
 | [Alternative Splicing Analysis](./Alternative-splicing-analysis) | Splice-aware alignment, splice-feature quantification, splice graph visualization and comparative read coverage analysis. |
+| [Variant Calling and Annotation](./Variant-calling-analysis) | Reference-based alignment, SNP and indel detection using GATK and VarScan, variant filtration and functional annotation using SnpEff. |
 
 ## Tools and Technologies
 
