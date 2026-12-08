@@ -43,9 +43,10 @@ Run from the project root in Linux or WSL. Prepare the input FASTQ, reference FA
 ```bash
 conda env create -f environment.yml
 conda activate variant-calling
-bash scripts/01\\\_GATK\\\_variant\\\_calling.sh
-bash scripts/02\\\_SnpEff\\\_annotation.sh
-bash scripts/03\\\_VarScan\\\_variant\\\_calling.sh
+
+bash scripts/01_GATK_variant_calling.sh
+bash scripts/02_SnpEff_annotation.sh
+bash scripts/03_VarScan_variant_calling.sh
 ```
 
 ## Results
@@ -54,15 +55,14 @@ bash scripts/03\\\_VarScan\\\_variant\\\_calling.sh
 
 The recorded SnpEff summary reported 8,805 processed variants, dominated by SNPs (8,309), with 273 insertions and 223 deletions.
 
-!\[Variant types](results/variant\_types.png)
+![Variant types](results/variant\_types.png)
 
 ### Functional impact
 
-Most predicted effects were MODIFIER (87.61%), followed by LOW (8.14%), MODERATE (3.96%) and HIGH (0.289%). The 175 HIGH-impact annotations are candidate effects, not necessarily 175 distinct variants. SnpEff reported 2,105 warnings and zero errors; warnings require review.
+Most predicted effects were MODIFIER (87.61%), followed by LOW (8.14%), MODERATE (3.96%) and HIGH (0.289%). The 175 HIGH-impact annotations are candidate effects, not necessarily 175 distinct variants. 
 
-!\[Functional impact](results/functional\_impact.png)
+![Functional impact](results/functional\_impact.png)
 
-The continuation analysis identified a synonymous C>T substitution in GDH3 (YAL062W) at chromosome I:32145, with predicted protein change p.Ala193Ala. Missense and frameshift candidates were also extracted.
 
 ### VarScan
 
