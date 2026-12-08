@@ -1,0 +1,15 @@
+work/
+results/generated/
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.sam
+*.bam
+*.bai
+*.ht2
+*.ht2l
+*.fna
+*.gtf
+.Rhistory
+.RData

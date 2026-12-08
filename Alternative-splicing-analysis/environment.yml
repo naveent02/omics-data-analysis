@@ -1,0 +1,10 @@
+name: alternative-splicing
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - hisat2
+  - samtools
+  - r-base
+  - bioconductor-sgseq
+  - bioconductor-summarizedexperiment
