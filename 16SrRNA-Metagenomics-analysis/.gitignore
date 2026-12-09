@@ -1,0 +1,5 @@
+work/
+*.fastq.gz
+*.qza
+*.qzv
+__pycache__/

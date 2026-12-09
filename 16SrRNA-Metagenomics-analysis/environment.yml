@@ -1,0 +1,9 @@
+# Inventory only; install the matching QIIME 2 2026.7 distribution first.
+name: qiime2-16s
+channels:
+  - conda-forge
+dependencies:
+  - python
+# QIIME 2 plugins: demux, dada2, feature-table, phylogeny,
+# feature-classifier, taxa, diversity, emperor, composition, metadata.
+# This YAML alone does not install QIIME 2.
