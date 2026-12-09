@@ -27,8 +27,8 @@ Run from the project root in Linux or WSL after preparing the input files.
 ```bash
 conda env create -f environment.yml
 conda activate chipseq
-bash scripts/01_alignment_peak_calling.sh
-bash scripts/02_peak_annotation_motif.sh
+bash scripts/01\_alignment\_peak\_calling.sh
+bash scripts/02\_peak\_annotation\_motif.sh
 ```
 
 
@@ -39,11 +39,11 @@ bash scripts/02_peak_annotation_motif.sh
 
 At approximately 1.58 Mb, Sample C shows enrichment with MACS2-called peaks.
 
-![Sample C peaks](results/sample\_C\_peaks.png)
+!\[Sample C peaks](results/sample\_C\_peaks.png)
 
 At approximately 2.788 Mb, one called peak is visible for Sample C and two for Sample D. This is a descriptive comparison, not a differential binding test.
 
-![Sample C and D peaks](results/sample\_C\_D\_peaks.png)
+!\[Sample C and D peaks](results/sample\_C\_D\_peaks.png)
 
 ### Peak annotation
 
@@ -59,7 +59,7 @@ MEME analyzed 993 Sample C peak sequences spanning 541,509 bp and reported three
 |2|1.6e-15|11|50 bp|
 |3|1.0e-14|8|50 bp|
 
-![MEME motif discovery](results/meme\_motifs.png)
+!\[MEME motif discovery](results/meme\_motifs.png)
 
 These motifs represent candidate sequence patterns associated with enriched regions.
 
