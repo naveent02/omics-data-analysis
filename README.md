@@ -9,18 +9,30 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 | [RNA-seq Analysis](./RNA-seq-analysis) | Quality control, sequence alignment, gene quantification, differential gene expression, functional enrichment and expression normalization. |
 | [Alternative Splicing Analysis](./Alternative-splicing-analysis) | Splice-aware alignment, splice-feature quantification, splice graph visualization and comparative read coverage analysis. |
 | [Variant Calling and Annotation](./Variant-calling-analysis) | Reference-based alignment, SNP and indel detection using GATK and VarScan, variant filtration and functional annotation using SnpEff. |
+| [ChIP-seq Analysis](./ChIP-seq-analysis) | Reference-based alignment, peak calling, peak annotation, genomic visualization and de novo motif discovery. |
+| [16S rRNA Metagenomics Analysis](./16SrRNA-Metagenomics-analysis) | Sequence quality filtering, ASV generation, taxonomic classification, phylogenetic analysis, alpha and beta diversity, and differential abundance analysis. |
 
 ## Tools and Technologies
 
 - **Programming:** R, Bash
 - **Quality Control:** FastQC
-- **Sequence Alignment:** Bowtie2, HISAT2
+- **Sequence Alignment:** Bowtie2, HISAT2, BWA
 - **Alignment Processing:** SAMtools
 - **Gene Quantification:** Rsubread (featureCounts)
 - **Differential Expression:** edgeR
 - **Alternative Splicing:** SGSeq
 - **Functional Enrichment:** g:Profiler
-- **Data Visualization:** ggplot2, pheatmap
+- **Variant Calling:** GATK, VarScan
+- **Variant Processing and Annotation:** BCFtools, SnpEff
+- **Peak Calling:** MACS2
+- **Peak Annotation and Genomic Interval Analysis:** HOMER, BEDTools
+- **Motif Discovery:** MEME Suite
+- **Genome Visualization:** IGV
+- **Metagenomics:** QIIME 2, DADA2
+- **Taxonomic Classification:** SILVA
+- **Phylogenetic Analysis:** MAFFT, FastTree
+- **Differential Abundance:** ANCOM-BC
+- **Data Visualization:** ggplot2, pheatmap, Emperor
 
 ## Repository Organization
 
