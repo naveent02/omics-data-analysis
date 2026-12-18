@@ -11,6 +11,7 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 | [Variant Calling and Annotation](./Variant-calling-analysis) | Reference-based alignment, SNP and indel detection using GATK and VarScan, variant filtration and functional annotation using SnpEff. |
 | [ChIP-seq Analysis](./ChIP-seq-analysis) | Reference-based alignment, peak calling, peak annotation, genomic visualization and de novo motif discovery. |
 | [16S rRNA Metagenomics Analysis](./16SrRNA-Metagenomics-analysis) | Sequence quality filtering, ASV generation, taxonomic classification, phylogenetic analysis, alpha and beta diversity, and differential abundance analysis. |
+| [Single-cell RNA-seq Analysis](./Single-cell-RNA-seq-analysis) | Quality control, normalization, PCA, UMAP, clustering, marker gene identification and cell-type annotation using Seurat. |
 
 ## Tools and Technologies
 
@@ -33,6 +34,7 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 - **Phylogenetic Analysis:** MAFFT, FastTree
 - **Differential Abundance:** ANCOM-BC
 - **Data Visualization:** ggplot2, pheatmap, Emperor
+- **Single-cell RNA-seq Analysis:** Seurat
 
 ## Repository Organization
 
