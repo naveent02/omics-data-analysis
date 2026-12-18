@@ -1,0 +1,5 @@
+generated_results/
+data/pbmc3k/
+.Rhistory
+.RData
+.Rproj.user/
