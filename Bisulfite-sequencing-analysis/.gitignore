@@ -1,0 +1,16 @@
+*.fastq.gz
+*.fq.gz
+*.fa
+*.fasta
+*.fai
+*.bam
+*.bai
+bismark_genome/
+bismark_output/
+*.bedGraph.gz
+*.cov.gz
+*_M-bias.txt
+*_splitting_report.txt
+CpG_context_*.txt*
+CHG_context_*.txt*
+CHH_context_*.txt*
