@@ -31,7 +31,7 @@ This workflow identifies and quantifies DNA methylation patterns from paired-end
 
 |Script|Description|
 |-|-|
-|`scripts/01\_bisulfite\_analysis.sh`|Reference preparation, paired-end alignment, BAM sorting and indexing, and methylation extraction.|
+|`scripts/01_bisulfite_analysis.sh`|Reference preparation, paired-end alignment, BAM sorting and indexing, and methylation extraction.|
 
 ## Results
 
@@ -61,23 +61,22 @@ Methylation was predominantly observed in the CpG context, with much lower methy
 
 The bedGraph methylation track and sorted BAM alignment track were visualized against the reference genome.
 
-!\[IGV methylation and alignment tracks](results/igv\_methylation\_tracks.png)
+![IGV methylation and alignment tracks](results/igv\_methylation\_tracks.png)
 
 ### CpG methylation at individual read positions
 
 In IGV bisulfite CG mode, red and blue bases indicate methylated and unmethylated cytosines, respectively. Both states are visible across reads at the same genomic positions.
 
-!\[IGV CpG methylation](results/igv\_cpg\_methylation.png)
+![IGV CpG methylation](results/igv\_cpg\_methylation.png)
 
 ## Running the workflow
 
 Install Bismark, Bowtie2 and SAMtools in a Linux environment. Place the original `ref.fa`, `R1.fastq.gz` and `R2.fastq.gz` in the project root and run from that directory:
 
 ```bash
-bash scripts/01\_bisulfite\_analysis.sh
+bash scripts/01_bisulfite_analysis.sh
 ```
 
-The alignment and sorted BAM files are stored in `bismark\_output/`. The methylation extractor writes its reports and methylation files to the working directory by default.
 
-For visualization, load `ref.fa`, the generated bedGraph file and the sorted BAM (with its index) into IGV. 
+For visualization, load `ref.fa`, the generated bedGraph file and the sorted BAM into IGV. 
 
