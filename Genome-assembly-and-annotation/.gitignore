@@ -1,0 +1,13 @@
+*.fastq
+*.fastq.gz
+*.fna
+*.fasta
+*.fa
+*.gff
+*_fastqc.html
+*_fastqc.zip
+Assembly_step1/
+ragtag_output/
+quast_contigs/
+quast_scaffolds/
+busco_output/
