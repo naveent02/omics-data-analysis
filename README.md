@@ -13,6 +13,7 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 | [16S rRNA Metagenomics Analysis](./16SrRNA-Metagenomics-analysis) | Sequence quality filtering, ASV generation, taxonomic classification, phylogenetic analysis, alpha and beta diversity, and differential abundance analysis. |
 | [Single-cell RNA-seq Analysis](./Single-cell-RNA-seq-analysis) | Quality control, normalization, PCA, UMAP, clustering, marker gene identification and cell-type annotation using Seurat. |
 | [Bisulfite Sequencing Analysis](./Bisulfite-sequencing-analysis) | Paired-end bisulfite read alignment, DNA methylation extraction, M-bias assessment and methylation visualization using Bismark and IGV. |
+| [Genome Assembly and Annotation](./Genome-assembly-and-annotation) | De novo genome assembly, reference-guided scaffolding, gene prediction and genome completeness assessment using Velvet, RagTag, AUGUSTUS and BUSCO. |
 
 ## Tools and Technologies
 
@@ -37,6 +38,7 @@ Bioinformatics workflows for the analysis and interpretation of high-throughput 
 - **Data Visualization:** ggplot2, pheatmap, Emperor
 - **Single-cell RNA-seq Analysis:** Seurat
 - **Bisulfite Sequencing Analysis:** Bismark
+- **Genome Assembly and Annotation:** Velvet, QUAST, RagTag, AUGUSTUS, GFFread, BUSCO
 
 ## Repository Organization
 
