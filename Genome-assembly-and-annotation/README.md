@@ -48,11 +48,11 @@ Reference-guided scaffolding increased sequence continuity.
 
 **Contig Nx plot**
 
-!\[Contig Nx](results/contigs\_nx.png)
+![Contig Nx](results/contigs\_nx.png)
 
 **Scaffold Nx plot**
 
-!\[Scaffold Nx](results/scaffolds\_nx.png)
+![Scaffold Nx](results/scaffolds\_nx.png)
 
 ### BUSCO completeness
 
@@ -83,8 +83,8 @@ conda install -c conda-forge -c bioconda fastqc velvet quast augustus gffread ra
 See [input data instructions](data/README.md). Run from the project root:
 
 ```bash
-bash scripts/01\_genome\_assembly.sh
-bash scripts/02\_genome\_annotation.sh
+bash scripts/01_genome_assembly.sh
+bash scripts/02_genome_annotation.sh
 ```
 
 For the final manual BLAST step, use a selected sequence from `multi.fasta` in [NCBI nucleotide BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch).
